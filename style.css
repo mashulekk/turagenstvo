@@ -1,0 +1,65 @@
+body 
+{font-family:Arial;}
+header
+{background-color:	#D388F6	;
+margin:0;
+padding:10px;}
+header h1
+{text-align:center}
+main h1
+{text-align:center}
+footer h1
+{text-align:center}
+.gora 
+{background-color:#FFDE87;
+  width:250px;
+margin:20px;
+padding:10px;
+display: inline-block;
+border-radius:5%;}
+img
+{width:250px;
+border-radius:5%;}
+
+.more 
+{background-color:#FFDE87;
+  width:250px;
+margin:20px;
+padding:10px;
+display: inline-block;
+border-radius:5%;}
+
+.gorod 
+{background-color:#FFDE87;
+  width:250px;
+margin:20px;
+padding:10px;
+display: inline-block;
+border-radius:5%;}
+
+.dokumenti
+{background-color:#CEFD86;
+  width:250px;
+margin:20px;
+padding:10px;
+display: inline-block;
+border-radius:5%;}
+
+.odegda
+{background-color:#CEFD86;
+  width:250px;
+margin:20px;
+padding:10px;
+display: inline-block;
+border-radius:5%;}
+
+.gadgeti
+{background-color:#CEFD86;
+  width:250px;
+margin:20px;
+padding:10px;
+display: inline-block;
+border-radius:5%;}
+ footer p
+{display: inline-block;
+margin:20px;}
